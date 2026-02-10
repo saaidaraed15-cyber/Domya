@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هدية حب لـ Domya</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fef6f0;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+  }
+  h1 {
+    color: #e85d75;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+  }
+  p {
+    font-size: 1.2em;
+    line-height: 1.5em;
+    margin-bottom: 30px;
+  }
+  .gallery img {
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s;
+  }
+  .gallery img:hover {
+    transform: scale(1.1);
+  }
+  .video-container, .music-container {
+    margin: 20px 0;
+  }
+  audio {
+    margin-top: 10px;
+  }
+  footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #666;
+  }
+</style>
+</head>
+<body><h1>Domya ❤️</h1>
+<p>دنيا، قلبي ما يهدأش كي ما نكون جنبك. ضحكتك تذوبني وكل كلمة منك تشعل روحي. من غيرك أيامي خاوية، ومعاك كل لحظة تولي عيد. نحبك برشة برشة، اليوم وغدوة وكل يوم يا أغلى دنيا.</p><div class="gallery">
+  <img src="placeholder1.jpg" alt="صورة 1">
+  <img src="placeholder2.jpg" alt="صورة 2">
+  <img src="placeholder3.jpg" alt="صورة 3">
+</div><div class="video-container">
+  <video width="320" height="240" controls>
+    <source src="placeholder-video.mp4" type="video/mp4">
+    متصفحك لا يدعم عرض الفيديو.
+  </video>
+</div><div class="music-container">
+  <audio controls>
+    <source src="placeholder-music.mp3" type="audio/mpeg">
+    متصفحك لا يدعم تشغيل الموسيقى.
+  </audio>
+</div><footer>
+  💌 صممت لك هديتك بحب ❤️
+</footer></body>
+</html>
